@@ -17,11 +17,11 @@
 - 角度/弧度切换
 - 自定义设置
 
-### Stable Diffusion 速查表
-艺术风格参考工具，包含：
-- 常用艺术风格示例
-- 快速查找和参考
-- 直观的展示界面
+### 菜谱抽取器
+「今天吃什么」抽签小应用，包含：
+- 早餐 / 正餐分类抽签
+- 菜谱管理（增删、计数）
+- 数据保存在浏览器 localStorage
 
 ## 技术栈
 
@@ -37,8 +37,8 @@
 ├── src/main.js            # 主页逻辑
 ├── style/main.css         # 主页样式
 ├── content/sites.json     # 网站数据
-├── calculator/            # 计算器应用
-└── StableDiffusion-CheatSheet/  # SD 速查表
+├── calculator/            # 计算器应用（MathLive + mathjs）
+└── recipe-picker/         # 菜谱抽取器
 ```
 
 ## 快速开始
@@ -65,7 +65,7 @@
 
 ```json
 {
-  "id": 6,
+  "id": 5,
   "slug": "tool-name",
   "toolName": "Tool Display Name",
   "toolUrl": "https://example.com",
