@@ -39,6 +39,26 @@
       "updatedDate": "2025-01-20",
       "description": "Privacy Tools",
       "chineseDescription": "隐私保护工具"
+    },
+    {
+      "id": 5,
+      "slug": "rgm",
+      "toolName": "怀旧游戏博物馆 RGM",
+      "toolUrl": "https://rgm.games/",
+      "emoji": "🕹️",
+      "updatedDate": "2026-12-05",
+      "description": "Retro Game Museum",
+      "chineseDescription": "在线玩数千款怀旧游戏，收录中国游戏史档案"
+    },
+    {
+      "id": 6,
+      "slug": "ableton-learning-music",
+      "toolName": "Learning Music (Ableton)",
+      "toolUrl": "https://learningmusic.ableton.com/zh-Hans/chords/chords.html",
+      "emoji": "🎹",
+      "updatedDate": "2026-12-05",
+      "description": "Interactive Music Lessons",
+      "chineseDescription": "Ableton 交互式音乐入门教程，浏览器里学节奏、旋律与和弦"
     }
   ]
 }
