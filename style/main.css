@@ -12,7 +12,8 @@ html {
 }
 
 body {
-  font-family: "JetBrains Mono", "Geist Mono", "SF Mono", "Menlo", monospace;
+  font-family: "JetBrains Mono", "Geist Mono", "SF Mono", "Menlo", "Microsoft YaHei",
+    "PingFang SC", monospace;
   background-color: #ffffff;
   color: #000000;
   line-height: 1.5;
@@ -33,6 +34,28 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   width: 100%;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.lang-toggle {
+  font: inherit;
+  background: none;
+  border: 1px solid #e5e5e5;
+  color: #666666;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.lang-toggle:hover {
+  border-color: #000000;
+  color: #000000;
 }
 
 /* Typography */
@@ -117,6 +140,27 @@ body {
   background-color: #fff5f5;
   padding: 2rem;
   border-radius: 0;
+  font-style: normal;
+  grid-column: 1 / -1;
+}
+
+.error-message p {
+  margin-bottom: 1rem;
+}
+
+.retry-btn {
+  font: inherit;
+  background: none;
+  border: 1px solid #cc0000;
+  color: #cc0000;
+  padding: 0.35rem 1.2rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.retry-btn:hover {
+  background-color: #cc0000;
+  color: #ffffff;
 }
 
 /* Responsive Design */

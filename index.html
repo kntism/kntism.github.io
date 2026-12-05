@@ -1,20 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{Website Favorites} | luling.xyz</title>
+    <title>{ 收藏夹 } | luling.xyz</title>
     <link rel="stylesheet" href="/style/main.css" />
   </head>
   <body>
     <div class="app-container">
       <div class="main-content">
-        <h1 class="page-title">{ Favorites }</h1>
+        <div class="top-bar">
+          <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+        </div>
+        <h1 id="page-title" class="page-title">{ 收藏夹 }</h1>
 
         <div id="sites-container" class="site-list">
           <!-- 网站数据将通过 JavaScript 动态加载 -->
-          <div class="loading-message">Loading...</div>
+          <div class="loading-message">加载中…</div>
         </div>
       </div>
     </div>
